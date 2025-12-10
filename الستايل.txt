@@ -1,0 +1,344 @@
+/* الخط العام */
+body {
+    font-family: 'Cairo', sans-serif;
+    margin: 0;
+    padding: 0;
+    background: #f0f8f5;
+    color: #333;
+}
+
+/* قائمة التنقل */
+nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    background: #a8e6cf;
+    padding: 15px;
+    gap: 10px;
+}
+nav a {
+    text-decoration: none;
+    padding: 10px 20px;
+    background: #dcedc1;
+    border-radius: 10px;
+    color: #2b6b4c;
+    font-weight: bold;
+    transition: 0.3s;
+}
+nav a:hover {
+    background: #b0eac2;
+}
+
+/* الهيدر */
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 40px 20px;
+    background: linear-gradient(to right, #a8e6cf, #dcedc1);
+}
+header .header-text {
+    max-width: 60%;
+}
+header h1 {
+    font-size: 2.5em;
+    margin: 0 0 10px 0;
+}
+header p {
+    font-size: 1.2em;
+}
+header img {
+    max-width: 35%;
+    border-radius: 20px;
+}
+
+/* الأقسام */
+section {
+    padding: 50px 20px;
+    display: none;
+}
+section.active {
+    display: block;
+}
+
+/* البطاقات */
+.cards-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+    max-width: 1000px;
+    margin: 0 auto 40px auto;
+}
+.info-card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    border: 1px solid #d9e9d9;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.05);
+    text-align: left;
+}
+.info-card h3 {
+    color: #2b6b4c;
+    margin-bottom: 15px;
+}
+.info-card ul li {
+    margin-bottom: 8px;
+    font-size: 16px;
+}
+
+/* الاقتباسات */
+.quote-box {
+    margin-top: 40px;
+    background: #e7f7e9;
+    padding: 20px 30px;
+    border-radius: 10px;
+    display: inline-block;
+    font-style: italic;
+    color: #2b6b4c;
+    text-align: center;
+}
+
+/* Hover Card */
+.hover-card {
+    position: relative;
+    width: 300px;
+    height: 200px;
+    overflow: hidden;
+    border-radius: 15px;
+    cursor: pointer;
+    margin: 20px auto;
+}
+.hover-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: 0.3s ease;
+    border-radius: 15px;
+}
+.hover-card .hover-text {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    left: 0;
+    background: rgba(0, 0, 0, 0.65);
+    color: #fff;
+    padding: 15px;
+    text-align: center;
+    font-size: 18px;
+    opacity: 0;
+    transition: 0.4s ease;
+    direction: rtl;
+}
+.hover-card:hover img {
+    transform: scale(1.1);
+}
+.hover-card:hover .hover-text {
+    opacity: 1;
+}
+
+/* عداد الماء */
+.water-section {
+    text-align: center;
+    padding: 40px 20px;
+}
+.cups-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 15px;
+}
+.cup {
+    width: 55px;
+    height: 75px;
+    border: 3px solid #60bdfd;
+    border-radius: 10px;
+    background-color: #e3f4ff;
+    transition: 0.4s;
+}
+.cup.filled {
+    background-color: #60bdfd;
+    box-shadow: 0 0 10px #60bdfd;
+}
+.btns button {
+    width: 55px;
+    height: 40px;
+    margin: 0 5px;
+    font-size: 25px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    background-color: #4da6ff;
+    color: white;
+    transition: 0.2s;
+}
+.btns button:hover {
+    transform: scale(1.1);
+}
+.msg {
+    font-size: 20px;
+    margin-top: 10px;
+    color: #0b80d0;
+    font-weight: bold;
+}
+.video-container {
+  width: 100%;
+  max-width: 700px;
+  margin: 20px auto;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.video-container iframe {
+  width: 100%;
+  height: 350px;
+  border: none;
+}
+/* الاختبارات */
+.quiz-section {
+    padding: 40px 20px;
+    text-align: center;
+    background: #e0f7fa;
+    margin-top: 40px;
+    border-radius: 15px;
+}
+.quiz-section h2 {
+    font-size: 32px;
+    color: #00796b;
+    margin-bottom: 20px;
+}
+.quiz-section label {
+    display: block;
+    margin: 10px 0;
+    font-size: 18px;
+}
+.quiz-section button {
+    margin-top: 20px;
+    padding: 10px 20px;
+    font-size: 18px;
+    border: none;
+    border-radius: 10px;
+    background-color: #00796b;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.quiz-section button:hover {
+    background-color: #004d40;
+}
+.feedback-card {
+  font-family: Arial, sans-serif;
+  border: 2px solid #ccc;
+  border-radius: 12px;
+  padding: 20px;
+  width: 250px;
+  text-align: center;
+  background: linear-gradient(145deg, #fefefe, #e6f7ff);
+  box-shadow: 5px 5px 15px rgba(0,0,0,0.1);
+  margin: 20px auto;
+  transition: transform 0.3s;
+}
+
+.feedback-card:hover {
+  transform: translateY(-5px);
+}
+
+.feedback-card .question {
+  font-size: 18px;
+  margin-bottom: 15px;
+  color: #333;
+}
+
+.feedback-card .buttons button {
+  font-size: 28px;
+  margin: 5px;
+  padding: 10px 15px;
+  cursor: pointer;
+  border: none;
+  border-radius: 8px;
+  transition: transform 0.2s, background-color 0.3s;
+}
+
+.feedback-card .buttons button:hover {
+  transform: scale(1.2);
+}
+
+#likeBtn {
+  background-color: #d4edda;
+}
+
+#likeBtn:active {
+  background-color: #a3e4a3;
+}
+
+#dislikeBtn {
+  background-color: #f8d7da;
+}
+
+#dislikeBtn:active {
+  background-color: #f5a3a3;
+}
+
+.feedback-card .message {
+  margin-top: 15px;
+  font-size: 16px;
+  color: #555;
+}
+.intro-text {
+  text-align: center;
+  padding: 50px 20px;
+}
+
+.intro-text h1 {
+  font-size: 2.5em;
+  margin-bottom: 20px;
+}
+
+.intro-text p {
+  font-size: 1.2em;
+  max-width: 700px;
+  margin: 0 auto 30px auto;
+  line-height: 1.6;
+}
+
+.start-button {
+  padding: 12px 30px;
+  background-color: #27ae60;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 18px;
+  cursor: pointer;
+  transition: background-color 0.3s, transform 0.2s;
+}
+
+.start-button:hover {
+  background-color: #2ecc71;
+  transform: scale(1.05);
+}
+
+.references {
+  background: #f9f9f9;
+  padding: 20px;
+  border-radius: 10px;
+  margin: 20px 0;
+}
+
+.references h2 {
+  color: #4CAF50;
+  margin-bottom: 15px;
+}
+
+.references ol li {
+  margin-bottom: 10px;
+  line-height: 1.6;
+}
+
+.references a {
+  color: #2196F3;
+  text-decoration: none;
+}
+
+.references a:hover {
+  text-decoration: underline;
+}

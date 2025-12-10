@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>من المعدة إلى المزاج</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<nav>
+  <a href="#intro" onclick="showSection('intro')">🏠 المقدمة</a>
+  <a href="#gut" onclick="showSection('gut')">🦠 عقلك الثاني</a>
+  <a href="#bacteria" onclick="showSection('bacteria')">🥦 بكتيريا السعادة</a>
+  <a href="#mood" onclick="showSection('mood')">🍞 ما يزعج معدتك</a>
+  <a href="#happy" onclick="showSection('happy')">🍌 غذاء السعادة</a>
+  <a href="#water" onclick="showSection('water')">💧 الماء</a>
+  <a href="#sleep" onclick="showSection('sleep')">🌙 الهضم والنوم</a>
+  <a href="#emotions" onclick="showSection('emotions')">💬 مشاعرك تهضم</a>
+  <a href="#balance" onclick="showSection('balance')">🌈 توازن الأمعاء</a>
+  <a href="#evaluation" onclick="showSection('evaluation')">📝 التقييم</a>
+  <a href="#about" onclick="showSection('about')">👤 من نحن</a>
+</nav>
+
+<!-- 1️⃣ المقدمة -->
+<section id="intro" class="active">
+  <div class="intro-text">
+    <h1>🏠 المقدمة</h1>
+    <p>
+      هل تعلم أن ما تأكله يمكن أن يؤثر على مزاجك؟ 
+      في هذا الموقع نتعرّف معًا على الطريقة التي تتواصل بها أمعاؤك مع دماغك، 
+      وكيف تلعب بعض الأطعمة دورًا في تحسين تركيزك وشعورك اليومي. 
+      ستجد معلومات بسيطة، وحقائق ممتعة، وأنشطة تفاعلية تساعدك على اكتشاف كيف يمكن للغذاء أن يصنع فرقًا في مزاجك وصحتك.
+    </p>
+    <button class="start-button" onclick="showSection('gut')">ابدأ رحلتك</button>
+  </div>
+</section>
+
+<!-- 2️⃣ عقلك الثاني -->
+<section id="gut">
+  <header>
+    <div class="header-text">
+      <h1>🦠 عقلك الثاني: الأمعاء</h1>
+      <p>تتواصل القناة الهضمية مع الدماغ عبر العصب الحائر، وتؤثر البكتيريا النافعة الموجودة في الأمعاء (الميكروبيوم) على مشاعرنا وسلوكنا.</p>
+    </div>
+    <img src="rrr.png" alt="صورة صحية">
+  </header>
+  <div class="quote-box">“رحلة الطعام تبدأ من الأمعاء وتصل للدماغ!”</div>
+<div class="video-container">
+  <video width="100%" height="auto" controls>
+    <source src="jh.mp4" type="video/mp4">
+    
+  </video>
+</div>
+</section>
+
+<!-- 3️⃣ بكتيريا السعادة -->
+<section id="bacteria">
+  <header>
+    <div class="header-text">
+      <h1>🥦 بكتيريا السعادة</h1>
+      <p>البكتيريا النافعة تساعد الجسم على إنتاج السيروتونين — هرمون مرتبط بالسعادة.</p>
+    </div>
+    <img src="ddd.png" alt="صورة صحية">
+  </header>
+  <div class="cards-grid">
+    <div class="info-card">
+      <h3>✔ أطعمة تساعد على توازنها</h3>
+      <ul><li>الزبادي</li><li>الكيمتشي</li><li>المخللات</li><li>الشوفان</li></ul>
+    </div>
+    <div class="info-card">
+      <h3>✖ أطعمة تضرها</h3>
+      <ul><li>السكريات المكررة</li><li>الدهون المهدرجة</li></ul>
+    </div>
+  </div>
+  <div class="quote-box">“ليس كل السعادة تأتي من القلب… بعضها من أمعائك!”</div>
+</section>
+
+<!-- 3️⃣ ما يزعج معدتك -->
+<section id="mood">
+  <header>
+    <div class="header-text">
+      <h1>🍞 ما الذي يزعج معدتك ويُزعج مزاجك؟</h1>
+      <p>أطعمة تسبب اضطرابات مزاجية مثل القلق أو الخمول.</p>
+    </div>
+    <img src="qqq.png" alt="صورة صحية">
+  </header>
+  <div class="cards-grid">
+    <div class="info-card"><h3>⚠ الأطعمة المزعجة</h3>
+      <ul><li>الكافيين الزائد ☕</li><li>الوجبات السريعة 🍔</li><li>السكريات البسيطة 🍰</li></ul>
+    </div>
+  </div>
+  <div class="quiz-section">
+    <h2>📝 اختبار سريع</h2>
+    <p>أي من هذه الأطعمة يسبب اضطراب في المزاج؟</p>
+    <form id="quizForm2">
+      <label><input type="radio" name="q2" value="correct"> الكافيين الزائد</label>
+      <label><input type="radio" name="q2" value="wrong"> الشوفان</label>
+      <label><input type="radio" name="q2" value="wrong"> الزبادي</label>
+      <button type="button" onclick="checkQuiz('q2','quizResult2')">عرض النتيجة</button>
+    </form>
+    <p id="quizResult2" style="font-weight:bold; margin-top:15px;"></p>
+  </div>
+</section>
+
+<!-- 4️⃣ غذاء السعادة -->
+<section id="happy">
+  <header>
+    <div class="header-text">
+      <h1>🍌 غذاء السعادة اليومية</h1>
+      <p>أطعمة تحسن المزاج وتزيد إفراز السيروتونين.</p>
+    </div>
+    <img src="xxx.png" alt="صورة صحية">
+  </header>
+  <div class="cards-grid">
+    <div class="info-card"><h3>🍌 الموز</h3><p>يحتوي على تريبتوفان يساعد على إفراز السيروتونين</p></div>
+    <div class="info-card"><h3>🍫 الشوكولاتة الداكنة</h3><p>تحفز الاندورفين</p></div>
+    <div class="info-card"><h3>🐟 السلمون</h3><p>يحتوي أوميغا 3 الداعم للمزاج</p></div>
+    <div class="info-card"><h3>🌰 المكسرات</h3><p>مغنيسيوم مهدئ للجهاز العصبي</p></div>
+  </div>
+</section>
+
+<!-- 5️⃣ الماء -->
+<section id="water">
+  <header>
+    <div class="header-text">
+      <h1>💧 الماء.. صفاء المزاج</h1>
+      <p>فقدان 2% فقط من الماء في الجسم قد يسبب تقلبًا مزاجيًا أو صداعًا.</p>
+    </div>
+    <img src="fff.png" alt="صورة صحية">
+  </header>
+  <div class="water-section">
+    <div class="cups-container">
+      <div class="cup"></div><div class="cup"></div><div class="cup"></div>
+      <div class="cup"></div><div class="cup"></div><div class="cup"></div>
+      <div class="cup"></div><div class="cup"></div>
+    </div>
+    <div class="btns">
+      <button id="plus">+</button>
+      <button id="minus">-</button>
+    </div>
+    <p id="waterMsg" class="msg"></p>
+  </div>
+</section>
+
+<!-- 6️⃣ الهضم والنوم -->
+<section id="sleep">
+  <header>
+    <div class="header-text">
+      <h1>🌙 الهضم والنوم</h1>
+      <p>لتحسين المزاج، احرص على أطعمة تساعد على النوم وتجنب الأكل الثقيل قبل النوم بساعتين.</p>
+    </div>
+    <img src="hhh.png" alt="صورة صحية">
+  </header>
+  <div class="cards-grid">
+    <div class="info-card"><h3>🥛 الحليب</h3><p>يساعد على النوم</p></div>
+    <div class="info-card"><h3>🌰 اللوز</h3><p>مهدئ طبيعي للجهاز العصبي</p></div>
+    <div class="info-card"><h3>🥝 الكيوي</h3><p>يحسن النوم</p></div>
+  </div>
+</section>
+
+<!-- 8️⃣ مشاعرك تهضم -->
+<section id="emotions">
+  <header>
+    <div class="header-text">
+      <h1>💬 مشاعرك تهضم أيضًا</h1>
+      <p>القلق يسبب ألم معدة، والحزن يبطئ الهضم. تعلم تمرين التنفس الهضمي لتهدئة المعدة والمزاج.</p>
+    </div>
+    <img src="vvv.png" alt="صورة صحية">
+  </header>
+
+  <!-- فيديو محلي -->
+  <div class="video-container">
+    <video width="100%" controls>
+      <source src="jk.mp4" type="video/mp4">
+      متصفحك لا يدعم تشغيل الفيديو.
+    </video>
+  </div>
+</section>
+
+<!-- 9️⃣ توازن الأمعاء -->
+<section id="balance">
+  <header>
+    <div class="header-text">
+      <h1>🌈 توازن الأمعاء = توازن المزاج</h1>
+      <p>العناية بالمعدة تعني العناية بالمشاعر، والغذاء المتوازن يعني حياة متزنة.</p>
+    </div>
+    <img src="ddd.png" alt="صورة صحية">
+  </header>
+ <div class="feedback-card">
+    <p class="question">هل المحتوى مفيد؟</p>
+    <div class="buttons">
+      <button id="likeBtn">👍</button>
+      <button id="dislikeBtn">👎</button>
+    </div>
+    <p id="feedbackMsg" class="message"></p>
+  </div>
+
+<div class="references">
+  <h2>📚 المراجع</h2>
+  <ol>
+    <li>
+      Foster, J. A., & Neufeld, K. A. M. (2013). 
+      <em>Gut–brain axis: How the microbiome influences anxiety and depression.</em> 
+      Trends in Neurosciences, 36(5), 305–312. 
+      <a href="https://doi.org/10.1016/j.tins.2013.01.005" target="_blank">الرابط</a>
+    </li>
+    <li>
+      Lach, G., Schellekens, H., Dinan, T. G., & Cryan, J. F. (2018). 
+      <em>Anxiety, depression, and the microbiome: A role for gut peptides.</em> 
+      Neurotherapeutics, 15(1), 36–59. 
+      <a href="https://doi.org/10.1007/s13311-017-0585-0" target="_blank">الرابط</a>
+    </li>
+    <li>
+      Mayer, E. A. (2011). 
+      <em>Gut feelings: The emerging biology of gut–brain communication.</em> 
+      Nature Reviews Neuroscience, 12(8), 453–466. 
+      <a href="https://doi.org/10.1038/nrn3071" target="_blank">الرابط</a>
+    </li>
+    <li>
+      Margolis, K. G., Cryan, J. F., & Mayer, E. A. (2021). 
+      <em>The microbiota-gut-brain axis: From motility to mood.</em> 
+      Gastroenterology, 160(5), 1486–1501. 
+      <a href="https://doi.org/10.1053/j.gastro.2020.10.066" target="_blank">الرابط</a>
+    </li>
+    <li>
+      Medicover Hospitals. (n.d.). 
+      <em>Chocolate and mood swings.</em> 
+      <a href="https://www.medicoverhospitals.in/ar/articles/chocolate-and-mood-swings?utm_source=chatgpt.com" target="_blank">الرابط</a>
+    </li>
+    <li>
+      Noor Al Seha. (2025, May). 
+      <em>Foods that improve mental health and mood.</em> 
+      <a href="https://www.nooralseha.com/2025/05/foods-that-improve-mental-health-and-mood.html?utm_source=chatgpt.com" target="_blank">الرابط</a>
+    </li>
+    <li>
+      St-Onge, M. P., Mikic, A., & Pietrolungo, C. E. (2016). 
+      <em>Effects of diet on sleep quality.</em> 
+      Advances in Nutrition, 7(5), 938–949. 
+      <a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5015038/" target="_blank">الرابط</a>
+    </li>
+  </ol>
+</div>
+
+</section>
+
+<!-- 🔟 التقييم -->
+<section id="evaluation">
+  <h1>📝 أسئلة التقييم النهائية</h1>
+  <div class="quiz-section">
+    <h2>1. ما هو الجزء المسؤول عن نقل الإشارات بين الأمعاء والدماغ؟</h2>
+    <form id="q1">
+      <label><input type="radio" name="q1" value="wrong"> الحجاب الحاجز</label>
+      <label><input type="radio" name="q1" value="correct"> العصب الحائر</label>
+      <label><input type="radio" name="q1" value="wrong"> الغدة الدرقية</label>
+      <label><input type="radio" name="q1" value="wrong"> النخاع الشوكي</label>
+      <button type="button" onclick="checkQuiz('q1','result1')">عرض النتيجة</button>
+    </form>
+    <p id="result1"></p>
+  </div>
+  <!-- ⿢ صح أو خطأ -->
+  <div class="quiz-section">
+    <h2>2. أكثر من 90% من هرمون السيروتونين يُنتج في الأمعاء.</h2>
+    <form id="q2">
+      <label><input type="radio" name="q2" value="correct"> صح</label><br>
+      <label><input type="radio" name="q2" value="wrong"> خطأ</label><br>
+      <button type="button" onclick="checkQuiz('q2','result2')">عرض النتيجة</button>
+    </form>
+    <p id="result2"></p>
+  </div>
+<!-- ⿤ اختيار من متعدد -->
+  <div class="quiz-section">
+    <h2>4. أي من هذه الأطعمة يساعد على نوم أفضل؟</h2>
+    <form id="q4">
+      <label><input type="radio" name="q4" value="wrong"> الوجبات السريعة</label><br>
+      <label><input type="radio" name="q4" value="correct"> اللوز</label><br>
+      <label><input type="radio" name="q4" value="wrong"> القهوة</label><br>
+      <label><input type="radio" name="q4" value="wrong"> الشوكولاتة بالحليب</label><br>
+      <button type="button" onclick="checkQuiz('q4','result4')">عرض النتيجة</button>
+    </form>
+    <p id="result4"></p>
+  </div>
+
+</section>
+
+<!-- 11️⃣ من نحن -->
+<section id="about">
+  <header>
+ <div class="header-text">
+<h1>👤 من نحن</h1>
+  <p>نحنُ طالبات ماجستير تقنيات التعليم في جامعة الملك عبد العزيز بجدة، ونقدّم هذا الموقع ضمن متطلبات مقرر لغة البرمجة التعليمية بإشراف الدكتورة رنا شاهيني.
+يهدف مشروعنا إلى تبسيط مفهوم العلاقة بين الأمعاء والمزاج بطريقة تعليمية تفاعلية تساعد الزائر على فهم تأثير الغذاء في الصحة النفسية بأسلوب ممتع وواضح.</p>
+ </div>
+  </header>
+<div class="cards-grid">
+    <div class="info-card">
+        <h3>👩🏻‍💻 فايزة الصيعري</h3>
+        <p>طالبة ماجستير تقنيات التعليم مشروع بحثي</p>
+    </div>
+
+    <div class="info-card">
+        <h3>👩🏻‍💻 نجوى هارون يعقوب</h3>
+        <p>طالبة ماجستير تقنيات التعليم مشروع بحثي</p>
+    </div>
+</div>
+</section>
+
+<script>
+    const likeBtn = document.getElementById('likeBtn');
+    const dislikeBtn = document.getElementById('dislikeBtn');
+    const feedbackMsg = document.getElementById('feedbackMsg');
+
+    likeBtn.addEventListener('click', () => {
+      feedbackMsg.textContent = "شكرًا لك! 😊 سعيدين أن المحتوى مفيد.";
+      likeBtn.disabled = true;
+      dislikeBtn.disabled = true;
+    });
+
+    dislikeBtn.addEventListener('click', () => {
+      feedbackMsg.textContent = "شكرًا لملاحظتك! سنعمل على تحسين المحتوى. 😔";
+      likeBtn.disabled = true;
+      dislikeBtn.disabled = true;
+    });
+
+function showSection(id) {
+  document.querySelectorAll('section').forEach(sec => sec.classList.remove('active'));
+  document.getElementById(id).classList.add('active');
+}
+
+/* اختبارات */
+function checkQuiz(qname,resultid){
+  const selected = document.querySelector('input[name="'+qname+'"]:checked');
+  const result = document.getElementById(resultid);
+  if(!selected){ result.textContent="الرجاء اختيار إجابة!"; result.style.color="red"; return; }
+  if(selected.value==="correct"){
+    result.textContent="🎉 إجابة صحيحة!";
+    result.style.color="green";
+  }else{
+    result.textContent="❌ إجابة خاطئة!";
+    result.style.color="red";
+  }
+}
+/* عداد الماء */
+let count=0;
+const messages={1:"يا سلام! كوب منعش! 💧",2:"برافو! جسمك سعيد! 😄",3:"شُرب ممتاز! أنت قوي! 💪",4:"رائع! الماء سر النشاط! ⚡",5:"مذهل! استمر! 🌟",6:"أحسنت! صحتك أهم ❤",7:"واو! مستوى ترطيب ممتاز! ✨",8:"🎉 وصلت للهدف! أنت بطل المياه! 💙"};
+const cups=document.querySelectorAll(".cup");const msg=document.getElementById("waterMsg");
+const plus=document.getElementById("plus");const minus=document.getElementById("minus");
+plus.onclick=()=>{if(count<8)count++;updateCups();};
+minus.onclick=()=>{if(count>0)count--;updateCups();};
+function updateCups(){cups.forEach((cup,i)=>cup.classList.toggle("filled",i<count)); msg.textContent=messages[count]||"";}
+
+</script>
+
+</body>
+</html>
